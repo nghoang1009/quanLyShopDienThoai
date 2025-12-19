@@ -115,7 +115,7 @@ session_start();
                 <td><?php echo $hang[$i]; ?></td>
                 <td><?php echo number_format($gia[$i]); ?> VNĐ</td>
                 <td>
-                    <form action="giohang_update.php" method="post" style="display:inline">
+                    <form action="giohang_edit.php" method="post" style="display:inline">
                         <input type="hidden" name="maitem" value="<?php echo $maitem[$i]; ?>">
                         <input type="number" name="soluong" value="<?php echo $soluong[$i]; ?>" min="1" style="width:60px">
                         <input type="submit" value="Cập nhật">

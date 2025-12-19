@@ -89,7 +89,7 @@ session_start();
         <li><a href="sanpham/sanpham.php"><i class="fa fa-mobile-screen"></i> Điện thoại</a></li>
         <li><a href="danhmuc/danhmuc.php"><i class="fa fa-tablet-screen-button"></i> Danh mục</a></li>
         <li><a href="nhanvien/nhanvien.php"><i class="fa fa-laptop"></i> Nhân viên</a></li>
-        <li><a href="#"><i class="fa fa-tv"></i> Giao hàng</a></li>
+        <li><a href="donhang/donhang.php"><i class="fa fa-tv"></i> Đơn hàng</a></li>
         <li><a href="khachhang/khachhang.php"><i class="fa fa-headphones"></i> Khách hàng</a></li>
         <li><a href="#"><i class="fa fa-clock"></i> Đồng hồ</a></li>
       </ul>

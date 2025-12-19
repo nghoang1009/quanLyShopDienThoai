@@ -93,7 +93,7 @@
         }
 	  ?>
       <tr>
-      <td colspan="11" align="right">Bảng có <?php echo $tong_bg?> sản phẩm</td>
+      <td colspan="12" align="right">Bảng có <?php echo $tong_bg?> sản phẩm</td>
       </tr>
     </table>
 </body>
