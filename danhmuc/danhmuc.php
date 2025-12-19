@@ -41,7 +41,8 @@
                 <td><?php echo $tendm[$i] ?></td>
                 <td> 
                     <a href="danhmuc_edit.php?madm=<?php echo $madm[$i] ?>">Sửa</a> |
-                    <a href="danhmuc_del.php?madm=<?php echo $madm[$i] ?>">Xóa</a>
+                    <a href="danhmuc_del.php?madm=<?php echo $madm[$i]; ?>" 
+                       onclick="return confirm('Bạn có chắc muốn xóa danh mục này?')">Xóa</a>
                 </td>
             </tr>
         <?php

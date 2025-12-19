@@ -92,7 +92,6 @@ session_start();
         <li><a href="#"><i class="fa fa-tv"></i> Giao hàng</a></li>
         <li><a href="khachhang/khachhang.php"><i class="fa fa-headphones"></i> Khách hàng</a></li>
         <li><a href="#"><i class="fa fa-clock"></i> Đồng hồ</a></li>
-        <li><a href="#"><i class="fa fa-wrench"></i> Giỏ hàng</a></li>
       </ul>
     </nav>
 
@@ -101,7 +100,7 @@ session_start();
 
 <!-- Nút giỏ hàng float -->
 <div class="cart-float">
-  <a href="giohang.php">
+  <a href="./giohang/giohang.php">
     <i class="fa fa-shopping-cart"></i>
     <span class="cart-count">0</span>
   </a>
