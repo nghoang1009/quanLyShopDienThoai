@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/nv.css">
     <title>Document</title>
 </head>
 <body>
@@ -48,7 +49,7 @@
                 <td><?php echo $ns[$i] ?></td>
                 <td> 
                     <a href="nhanvien_edit.php?manv=<?php echo $manv[$i] ?>">Sửa</a> |
-                    <a href="nhanvien_del.php?masp=<?php echo $manv[$i]; ?>" 
+                    <a href="nhanvien_del.php?manv=<?php echo $manv[$i]; ?>" 
                        onclick="return confirm('Bạn có chắc muốn xóa nhân viên này?')">Xóa</a>
                 </td>
             </tr>
